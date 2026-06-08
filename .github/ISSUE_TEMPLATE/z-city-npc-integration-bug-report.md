@@ -1,7 +1,7 @@
 ---
 name: Z-City NPC Integration Bug Report
 about: Use only for the listed addon name
-title: ''
+title: "[ZCNPCi]"
 labels: ''
 assignees: ''
 
